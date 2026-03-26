@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutz – Kim Lara Ratz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream: #faf8f4;
+      --ink: #1c1a17;
+      --ink-muted: #6b6760;
+      --ink-faint: #b0ada7;
+      --border: #e2ddd7;
+      --accent: #8b6f5e;
+      --accent-light: #f0ebe6;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 2rem 2rem;
+      max-width: 760px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 500;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: var(--ink-muted);
+      font-weight: 300;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      width: 100%;
+      padding: 3rem 2rem 5rem;
+      flex: 1;
+    }
+
+    .section {
+      margin-bottom: 3rem;
+    }
+
+    .section-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin-bottom: 1rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .prose {
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.8;
+      font-weight: 300;
+    }
+
+    .prose + .prose {
+      margin-top: 0.9rem;
+    }
+
+    .prose a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .prose a:hover {
+      text-decoration: underline;
+    }
+
+    .note-box {
+      background: var(--accent-light);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 4px 4px 0;
+      padding: 1rem 1.25rem;
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+      margin-top: 1.5rem;
+    }
+
+    .note-box strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+    }
+
+    .info-row {
+      display: contents;
+    }
+
+    .info-row .label {
+      font-size: 13px;
+      color: var(--ink-muted);
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border);
+      font-weight: 400;
+    }
+
+    .info-row .value {
+      font-size: 14px;
+      color: var(--ink);
+      padding: 0.75rem 0 0.75rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      font-weight: 400;
+      word-break: break-word;
+    }
+
+    .info-row .value a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .info-row .value a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      max-width: 760px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .footer-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .footer-legal {
+      font-size: 12px;
+      color: var(--ink-faint);
+    }
+
+    @media (max-width: 540px) {
+      .info-grid { grid-template-columns: 1fr; }
+      .info-row .label {
+        border-bottom: none;
+        padding-bottom: 0.1rem;
+        font-size: 11px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+      .info-row .value {
+        padding-left: 0;
+        padding-top: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="eyebrow">Rechtliche Informationen</p>
+    <h1>Datenschutz&shy;erklärung</h1>
+    <p class="subtitle">Gemäß DSGVO &amp; BDSG</p>
+  </header>
+
+  <main>
+
+    <!-- 1. Verantwortliche -->
+    <div class="section">
+      <p class="section-label">Verantwortliche Person</p>
+      <div class="info-grid">
+        <div class="info-row">
+          <span class="label">Name</span>
+          <span class="value">Kim Lara Ratz</span>
+        </div>
+        <div class="info-row">
+          <span class="label">Adresse</span>
+          <span class="value">Im Mittenfeld 69<br>42859 Remscheid<br>Deutschland</span>
+        </div>
+        <div class="info-row">
+          <span class="label">E-Mail</span>
+          <span class="value"><a href="mailto:rki.mara@web.de">rki.mara@web.de</a></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Allgemein -->
+    <div class="section">
+      <p class="section-label">Allgemeine Hinweise</p>
+      <p class="prose">
+        Der Schutz deiner persönlichen Daten ist mir wichtig. Diese Datenschutzerklärung informiert dich darüber, welche Daten beim Besuch dieser Website erhoben werden und wie damit umgegangen wird.
+      </p>
+      <p class="prose">
+        Diese Website ist eine rein informative, statische Seite. Es werden keine eigenen Cookies gesetzt, kein Tracking durchgeführt und keine personenbezogenen Daten aktiv erhoben oder gespeichert.
+      </p>
+    </div>
+
+    <!-- 3. Hosting -->
+    <div class="section">
+      <p class="section-label">Hosting &amp; Server-Logfiles</p>
+      <p class="prose">
+        Diese Website wird als statische HTML-Datei bereitgestellt und über kein externes Hosting-System betrieben. Es fallen daher keine Server-Logfiles durch einen externen Anbieter an.
+      </p>
+      <p class="prose">
+        Sollte die Website zukünftig über einen Webhoster bereitgestellt werden, werden die Datenschutzhinweise des jeweiligen Anbieters ergänzt.
+      </p>
+    </div>
+
+    <!-- 4. Externe Plattformen -->
+    <div class="section">
+      <p class="section-label">Externe Verkaufsplattformen</p>
+      <p class="prose">
+        Meine Bücher und E-Books werden ausschließlich über externe Plattformen angeboten und verkauft. Diese Plattformen betreiben ihren eigenen Auftritt und verarbeiten personenbezogene Daten nach ihren eigenen Datenschutzrichtlinien, auf die ich keinen Einfluss habe.
+      </p>
+      <div class="info-grid" style="margin-top: 1rem;">
+        <div class="info-row">
+          <span class="label">BoD</span>
+          <span class="value">
+            Books on Demand GmbH<br>
+            <a href="https://www.bod.de/datenschutz" target="_blank" rel="noopener noreferrer">bod.de/datenschutz</a>
+          </span>
+        </div>
+        <div class="info-row">
+          <span class="label">Amazon</span>
+          <span class="value">
+            Amazon Europe Core S.à r.l.<br>
+            <a href="https://www.amazon.de/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ" target="_blank" rel="noopener noreferrer">Datenschutzhinweise Amazon</a>
+          </span>
+        </div>
+      </div>
+      <div class="note-box">
+        <strong>Hinweis:</strong> Wenn du auf diesen Plattformen einkaufst, gelten ausschließlich deren Datenschutzbestimmungen. Ich erhalte dabei keine personenbezogenen Daten der Käuferinnen und Käufer.
+      </div>
+    </div>
+
+    <!-- 5. Social Media -->
+    <div class="section">
+      <p class="section-label">Social Media</p>
+      <p class="prose">
+        Auf dieser Website befinden sich Links zu meinen Social-Media-Profilen. Es handelt sich dabei um einfache externe Links – es sind keine Plugins oder eingebettete Inhalte integriert, die automatisch Daten übertragen.
+      </p>
+      <p class="prose">
+        Erst wenn du aktiv auf einen Link klickst und die jeweilige Plattform besuchst, gelten deren Datenschutzbestimmungen. Ich weise ausdrücklich darauf hin, dass ich keinen Einfluss auf die Datenverarbeitung dieser Plattformen habe.
+      </p>
+      <div class="info-grid" style="margin-top: 1rem;">
+        <div class="info-row">
+          <span class="label">Instagram</span>
+          <span class="value">
+            Meta Platforms Ireland Ltd.<br>
+            <a href="https://privacycenter.instagram.com/policy" target="_blank" rel="noopener noreferrer">Datenschutzrichtlinie Instagram</a>
+          </span>
+        </div>
+        <div class="info-row">
+          <span class="label">TikTok</span>
+          <span class="value">
+            TikTok Technology Limited<br>
+            <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/de-DE" target="_blank" rel="noopener noreferrer">Datenschutzrichtlinie TikTok</a>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Betroffenenrechte -->
+    <div class="section">
+      <p class="section-label">Deine Rechte</p>
+      <p class="prose">
+        Gemäß DSGVO stehen dir folgende Rechte zu: Auskunft über gespeicherte Daten (Art. 15 DSGVO), Berichtigung unrichtiger Daten (Art. 16 DSGVO), Löschung deiner Daten (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO) sowie Widerspruch gegen die Verarbeitung (Art. 21 DSGVO).
+      </p>
+      <p class="prose">
+        Da diese Website keine personenbezogenen Daten aktiv erhebt, fallen in der Regel keine Daten an, über die Auskunft erteilt werden müsste. Bei Fragen oder Anliegen kannst du mich jederzeit per E-Mail kontaktieren: <a href="mailto:rki.mara@web.de">rki.mara@web.de</a>
+      </p>
+      <p class="prose">
+        Du hast außerdem das Recht, dich bei der zuständigen Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig ist die Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (<a href="https://www.ldi.nrw.de" target="_blank" rel="noopener noreferrer">ldi.nrw.de</a>).
+      </span></p>
+    </div>
+
+    <!-- 7. Aktualität -->
+    <div class="section">
+      <p class="section-label">Aktualität dieser Erklärung</p>
+      <p class="prose">
+        Diese Datenschutzerklärung ist aktuell gültig und hat den Stand März 2026. Sie kann angepasst werden, wenn sich die Website oder die rechtlichen Anforderungen ändern.
+      </p>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-name">Kim Lara Ratz</span>
+      <span class="footer-legal">Stand: März 2026</span>
+    </div>
+  </footer>
+
+</body>
+</html>
